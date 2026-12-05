@@ -9,7 +9,7 @@ COPY src/web ./src/web
 RUN npm run build
 
 # Stage 2: the Rails app, with the built web app in its public folder.
-FROM ruby:3.3-slim
+FROM ruby:3.3.11-slim
 ENV RAILS_ENV=production \
     BUNDLE_WITHOUT="development:test" \
     BUNDLE_DEPLOYMENT=1 \
