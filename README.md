@@ -9,11 +9,6 @@ Rehearsal room booking for a fictional music school: a Ruby on Rails GraphQL API
 
 ![The day calendar, one column per room](docs/screenshots/calendar.png)
 
-> **About this screenshot.** It shows the seeded demo data. To take it again after a
-> design change: run `bin/demo`, open <http://localhost:3400>, choose "Continue as
-> staff", set the browser window to 1280 × 800, and save the visible page as
-> `docs/screenshots/calendar.png`.
-
 Room Booking is a portfolio demo, not a product. Everything in it is fictional: the
 schools, the people and the bookings.
 
@@ -149,6 +144,13 @@ docs        architecture, decisions, testing, security, references
 ## Author
 
 Nawfal Imran · [GitHub](https://github.com/Nawfaldev19) · [LinkedIn](https://www.linkedin.com/in/nawfal-imran-886b13218)
+
+<details>
+<summary>Recapturing the screenshot</summary>
+
+The screenshot shows the seeded demo data. Run `bin/demo`, open <http://localhost:3400>, choose "Continue as staff", set the browser window to 1280 × 800, and save the visible page as `docs/screenshots/calendar.png`.
+
+</details>
 
 ## License
 
