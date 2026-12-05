@@ -1,0 +1,21 @@
+# Render Blueprint: one free web service built from the Dockerfile. Rails serves both
+# the GraphQL API and the built React pages. Nothing is deployed until you apply the
+# Blueprint on Render (New > Blueprint).
+#
+# The free disk is ephemeral: SQLite is re-created and re-seeded after every restart
+# or redeploy, so changes made by visitors do not last. That suits a demo.
+services:
+  - type: web
+    name: room-booking-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: PUBLIC_URL
+        value: https://room-booking-demo.onrender.com
+      - key: DATABASE_PATH
+        value: storage/production.sqlite3
+      # Render generates a random value on first deploy; nobody has to paste a secret.
+      - key: SECRET_KEY_BASE
+        generateValue: true
