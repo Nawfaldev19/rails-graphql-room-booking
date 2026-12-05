@@ -6,14 +6,14 @@
 # or redeploy, so changes made by visitors do not last. That suits a demo.
 services:
   - type: web
-    name: room-booking-demo
+    name: rehearsal-room-booking
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
     healthCheckPath: /healthz
     envVars:
       - key: PUBLIC_URL
-        value: https://room-booking-demo.onrender.com
+        value: https://rehearsal-room-booking.onrender.com
       - key: DATABASE_PATH
         value: storage/production.sqlite3
       # Render generates a random value on first deploy; nobody has to paste a secret.
