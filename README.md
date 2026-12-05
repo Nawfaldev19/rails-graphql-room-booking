@@ -2,6 +2,8 @@
 
 Rehearsal room booking for a fictional music school: a Ruby on Rails GraphQL API with a typed React front end.
 
+**Live demo:** [rehearsal-room-booking.onrender.com](https://rehearsal-room-booking.onrender.com): choose "Continue as staff" or another role. It runs on a free tier, so the first load after a quiet spell may take a minute while the server wakes up. Demo data resets on restart.
+
 [![CI](https://github.com/Nawfaldev19/rails-graphql-room-booking/actions/workflows/ci.yml/badge.svg)](https://github.com/Nawfaldev19/rails-graphql-room-booking/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f5c5c.svg)](LICENSE)
 
